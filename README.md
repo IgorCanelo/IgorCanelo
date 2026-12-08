@@ -1,46 +1,25 @@
-## Hi there 👋
+# Igor Canelo
 
-## 🔭 Currently Working As:
-I am a **Data Scientist** with experience in building data pipelines, developing metrics for business insights, and optimizing processes through automation.
+Data scientist. I started out in accounting, kept automating routines with Python, and today I build forecasting models and LLM-powered systems at market4u.
 
-## 🌱 Technical Skills:
-I have expertise in various technologies, including:
+## What I'm working on
 
-- **Programming Languages**: Python (Pandas, NumPy, Matplotlib, Seaborn), SQL
-- **Data Processing**: PySpark, Airflow
-- **API Development & Integration**: Flask, FastAPI
-- **Cloud Platforms**: AWS
-- **Databases**: SQL & NoSQL
-- **Data Analysis & Visualization**: Power BI, Matplotlib, Seaborn
-- **Versioning**: Git, GitHub
+- **Demand forecasting** for distribution centers, with an engine that suggests how much of each product to buy
+- **Expansion**, with a model that estimates revenue for locations the network hasn't reached yet
+- **Image-based auditing**, with an LLM that reviews more than 40,000 store photos a month
 
+The code belongs to the company and stays private. Results are on my [LinkedIn](https://www.linkedin.com/in/igor-canelo).
 
-<div align="center">
-  <a href="https://github.com/IgorCanelo">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=IgorCanelo&show_icons=true&theme=dracula&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=IgorCanelo&layout=compact&langs_count=7&theme=dracula"/>
-</div>
+## Outside work
 
-### 🛠 Tech Stack:
-<div style="display: inline_block"><br>
-<div style="display: inline_block"><br>
-  <img align="center" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
-  <img align="center" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg">
-  <img align="center" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/apacheairflow/apacheairflow-original.svg">
-  <img align="center" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg">
-  <img align="center" height="30" width="40" src="https://upload.wikimedia.org/wikipedia/commons/f/f3/Apache_Spark_logo.svg">
-  <img align="center" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg">
-  <img align="center" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg">
-  <img align="center" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/matplotlib/matplotlib-original.svg">
-  <img align="center" height="30" width="40" src="https://raw.githubusercontent.com/scikit-learn/scikit-learn/main/doc/logos/scikit-learn-logo-small.png">
-  <img align="center" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/flask/flask-original.svg">
+### [Home automation with computer vision](https://github.com/IgorCanelo/computer-vision) (my bachelor's capstone)
 
-  
-</div>
-</div>
+A Telegram bot that reads the car's license plate to open the gate, watches the backyard at night, and turns on the light with a hand gesture. YOLOv8, PyTorch, BoTSORT.
 
-## 📫 Connect with me:
-<div> 
-  <a href="https://www.linkedin.com/in/igor-canelo" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>
-</div>
+Demo videos of the [bot](https://youtube.com/shorts/bafKMjyxbHs), the [gate](https://www.youtube.com/watch?v=FaeOrWizNqM), [monitoring](https://youtu.be/2uqLnGz_T5Q) and the [alarm](https://youtube.com/shorts/MgSunsz3F28).
 
+## Stack
+
+Python · SQL · PySpark · Databricks · MLflow · LightGBM · scikit-learn · PyTorch · LangGraph
+
+[LinkedIn](https://www.linkedin.com/in/igor-canelo)
