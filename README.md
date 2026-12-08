@@ -1,6 +1,6 @@
 # Igor Canelo
 
-Data scientist. I started out in accounting, kept automating routines with Python, and today I build forecasting models and LLM-powered systems at market4u.
+Data scientist at market4u, Brazil's largest network of autonomous mini-markets. I build predictive models and LLM-powered systems, from framing the business problem to testing them against the process the company already uses.
 
 ## What I'm working on
 
